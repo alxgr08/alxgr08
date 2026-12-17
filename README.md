@@ -2,9 +2,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=180&section=header&text=Alexis%20Gil%20Rojas&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Desarrollador%20Full%20Stack%20%C2%B7%20Ciencias%20de%20la%20Computaci%C3%B3n%20%40%20UTEC&descSize=16&descAlignY=58" width="100%"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=2563EB&center=true&vCenter=true&width=620&lines=Construyo+productos+web+que+se+usan+en+eventos+reales;React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+PostgreSQL;De+la+idea+a+producci%C3%B3n%2C+r%C3%A1pido+y+bien+hecho" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=2563EB&center=true&vCenter=true&width=620&lines=Desarrollo+plataformas+web+que+funcionan+en+eventos+reales;React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+PostgreSQL;Llevo+cada+idea+hasta+producci%C3%B3n" alt="Typing SVG" /></a>
 
-<a href="https://linkedin.com/in/alexis-gil-rojas"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/diego-alexis-gil-rojas-7832403a0/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:diegoalexisgr08@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/Lima,%20Perú-111827?style=for-the-badge&logo=googlemaps&logoColor=white"/>
 <img src="https://img.shields.io/badge/Disponible%20para%20proyectos-16A34A?style=for-the-badge"/>
@@ -13,79 +13,79 @@
 
 ---
 
-## 👋 Sobre mí
+## Sobre mí
 
-Soy **Alexis**, estudiante de Ciencias de la Computación en **UTEC** y desarrollador full stack. Me gusta construir cosas que la gente usa de verdad: plataformas que funcionan en vivo durante ferias comerciales, apps que resuelven un problema concreto de un negocio y herramientas que hacen más divertido algo que ya te gusta.
+Me llamo **Alexis**, curso Ciencias de la Computación en **UTEC** y trabajo como desarrollador full stack. Lo que más disfruto es crear software con uso real: sistemas que operan en vivo durante ferias comerciales, aplicaciones que le ahorran tiempo a un negocio y herramientas que mejoran la experiencia de algo que ya me apasiona.
 
-- 💼 Hoy trabajo como **Desarrollador Full Stack en Tupaq Producciones**, creando y manteniendo las plataformas web de sus ferias (incluidos eventos de **Sodimac**).
-- 🎓 Ganador de **Beca 18 (2023)**, beca nacional por mérito para el 5 % superior de postulantes.
-- 🤖 Trabajo con desarrollo asistido por IA (Claude Code, Codex) para entregar más rápido sin perder calidad.
-- 🌱 Ahora mismo aprendiendo: arquitecturas en la nube y sistemas basados en eventos en AWS.
-- 🗣️ Español nativo · Inglés B1 certificado.
+- Formo parte de **Tupaq Producciones** como desarrollador full stack: construyo y mantengo las plataformas web que se usan en sus ferias, entre ellas las de **Sodimac**.
+- Obtuve la **Beca 18 (2023)**, una beca nacional que se otorga por mérito al 5 % mejor de los postulantes.
+- Me apoyo en herramientas de IA como Claude Code y Codex para avanzar más rápido sin descuidar la calidad.
+- Actualmente profundizo en arquitecturas cloud y sistemas orientados a eventos sobre AWS.
+- Hablo español como lengua materna y tengo certificación de inglés B1.
 
 ---
 
-## 📊 Dashboard de proyectos
+## Dashboard de proyectos
 
 <div align="center">
 
 | | |
 |:---:|:---:|
-| <h1>3+</h1>Plataformas en producción | <h1>2</h1>Ferias de Sodimac atendidas |
-| <h1>4</h1>Proyectos públicos | <h1>2025</h1>Desarrollando profesionalmente desde |
+| <h1>3+</h1>Plataformas funcionando en producción | <h1>2</h1>Ferias de Sodimac a mi cargo |
+| <h1>4</h1>Repositorios públicos | <h1>2025</h1>Año en que empecé a trabajar en desarrollo |
 
 </div>
 
-### 💼 Proyectos de trabajo
+### Proyectos de trabajo
 
-| Proyecto | Para quién | Qué resuelve | Stack | Estado |
+| Proyecto | Cliente | Problema que resuelve | Tecnologías | Estado |
 |---|---|---|---|---|
-| **Registro de Socios** | Sodimac · Tupaq Producciones | El personal registra socios estándar y VIP sobre una base precargada, con búsqueda y estados al instante. | React · Node.js · PostgreSQL | ![](https://img.shields.io/badge/-En%20producción-16A34A?style=flat-square) |
-| **Registro de Ventas** | Feria comercial · Tupaq Producciones | Ventas registradas en vivo desde varios puntos, con carga masiva y exportación a CSV. | React · Node.js · PostgreSQL | ![](https://img.shields.io/badge/-En%20producción-16A34A?style=flat-square) |
-| **[Módulo de registro para eventos](https://github.com/alxgr08/optimized-registration-module)** | Eventos de alto tráfico | Versión reutilizable de las plataformas anteriores: Excel, roles e impresión de credenciales. | React · Node.js · PostgreSQL | ![](https://img.shields.io/badge/-Publicándose-F59E0B?style=flat-square) |
-| **Dream Clean** | Cliente freelance | Landing page para presentar servicios y recibir consultas. | React | ![](https://img.shields.io/badge/-Entregado-2563EB?style=flat-square) |
-| **Tusuy** · web corporativa | DigiVibe Solutions | Lideré el frontend de la plataforma corporativa y de la app móvil. | React | ![](https://img.shields.io/badge/-Entregado-2563EB?style=flat-square) |
+| **Registro de Socios** | Sodimac · Tupaq Producciones | Permite al personal del evento inscribir socios estándar y VIP sobre una base ya cargada, con búsqueda y cambios de estado inmediatos. | React · Node.js · PostgreSQL | ![](https://img.shields.io/badge/-En%20producción-16A34A?style=flat-square) |
+| **Registro de Ventas** | Feria comercial · Tupaq Producciones | Centraliza las ventas registradas desde distintos puntos al mismo tiempo, con carga masiva de datos y descarga en CSV. | React · Node.js · PostgreSQL | ![](https://img.shields.io/badge/-En%20producción-16A34A?style=flat-square) |
+| **[Módulo de registro para eventos](https://github.com/alxgr08/optimized-registration-module)** | Eventos con mucho público | Reúne lo aprendido en los proyectos anteriores en una base reutilizable: importación desde Excel, roles e impresión de credenciales. | React · Node.js · PostgreSQL | ![](https://img.shields.io/badge/-Publicándose-F59E0B?style=flat-square) |
+| **Dream Clean** | Cliente freelance | Página de presentación para mostrar los servicios del negocio y captar consultas de clientes. | React | ![](https://img.shields.io/badge/-Entregado-2563EB?style=flat-square) |
+| **Tusuy** · web corporativa | DigiVibe Solutions | Estuve a cargo del frontend tanto de la web corporativa como de la aplicación móvil. | React | ![](https://img.shields.io/badge/-Entregado-2563EB?style=flat-square) |
 
-### 🚀 Proyectos personales y académicos
+### Proyectos personales y académicos
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### 🎮 [PokeLector](https://github.com/alxgr08/PokeLector)
-Web para jugar retos Nuzlocke de Pokémon con amigos: las muertes aparecen en vivo para todo el grupo, con clasificación, equipos y foro.
+#### [PokeLector](https://github.com/alxgr08/PokeLector)
+Plataforma para organizar retos Nuzlocke de Pokémon en grupo: cada vez que cae un Pokémon, todos lo ven al momento, junto con la tabla de posiciones, los equipos y un foro.
 
 `Next.js` `TypeScript` `PostgreSQL` `Tiempo real`
 
-[🔗 Ver en vivo](https://poke-lector.vercel.app)
+[Abrir la web](https://poke-lector.vercel.app)
 
 </td>
 <td width="50%" valign="top">
 
-#### 🔊 [CantaPE](https://github.com/alxgr08/CantaPE)
-App Android que anuncia en voz alta cada Yape recibido, pensada para bodegas y negocios que cobran mientras atienden.
+#### [CantaPE](https://github.com/alxgr08/CantaPE)
+Aplicación para Android que lee en voz alta cada pago de Yape que recibes, ideal para negocios que cobran mientras atienden al público.
 
 `Java` `Android` `Text-to-Speech`
 
-[📲 Descargar APK](https://github.com/alxgr08/CantaPE/releases/latest/download/CantaPE.apk)
+[Descargar el APK](https://github.com/alxgr08/CantaPE/releases/latest/download/CantaPE.apk)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### 📈 [PPM · Portafolio de proyectos](https://github.com/alxgr08/web-ppm)
-Frontend de un sistema para gestionar muchos proyectos a la vez: dashboard ejecutivo, kanban y carga de trabajo, conectado a 6 microservicios en AWS.
+#### [PPM · Portafolio de proyectos](https://github.com/alxgr08/web-ppm)
+Interfaz web para administrar varios proyectos en paralelo, con panel ejecutivo, tablero kanban y vista de carga de trabajo, conectada a 6 microservicios en AWS.
 
 `Next.js` `Tailwind` `AWS Amplify`
 
-[🔗 Ver en vivo](https://main.d1x0c0t0mq8zy7.amplifyapp.com)
+[Abrir la web](https://main.d1x0c0t0mq8zy7.amplifyapp.com)
 
 </td>
 <td width="50%" valign="top">
 
-#### ➕ Próximo proyecto
-Aquí va lo siguiente que publique. 👀
+#### Próximo proyecto
+Este espacio queda reservado para lo próximo que publique.
 
 </td>
 </tr>
@@ -93,7 +93,7 @@ Aquí va lo siguiente que publique. 👀
 
 ---
 
-## 🛠️ Con qué trabajo
+## Tecnologías que uso
 
 <div align="center">
 
@@ -110,7 +110,7 @@ Aquí va lo siguiente que publique. 👀
 
 ---
 
-## 📈 Actividad en GitHub
+## Mi actividad en GitHub
 
 <div align="center">
 
@@ -127,7 +127,7 @@ Aquí va lo siguiente que publique. 👀
 
 <div align="center">
 
-**¿Tienes un proyecto en mente?** Escríbeme por [LinkedIn](https://linkedin.com/in/alexis-gil-rojas) o a [diegoalexisgr08@gmail.com](mailto:diegoalexisgr08@gmail.com).
+**¿Quieres trabajar conmigo o tienes una idea?** Contáctame por [LinkedIn](https://www.linkedin.com/in/diego-alexis-gil-rojas-7832403a0/) o a [diegoalexisgr08@gmail.com](mailto:diegoalexisgr08@gmail.com).
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=100&section=footer" width="100%"/>
 
